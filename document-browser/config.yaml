@@ -1,0 +1,14 @@
+name: "Document Browser"
+version: "1.0.0"
+slug: "document_browser"
+description: "Read-only document viewer for /mnt/network_drive"
+startup: services
+boot: auto
+host_network: true
+options: {}
+schema: {}
+ports:
+  8099/tcp: 8099
+map:
+  - mnt:rw
+

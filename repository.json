@@ -1,0 +1,13 @@
+{
+  "name": "Daniel's Custom Add-ons",
+  "url": "https://github.com/kingfish372/HA_Doc_browser",
+  "maintainer": "Daniel",
+  "addons": {
+    "document_browser": {
+      "name": "Document Browser",
+      "slug": "document_browser",
+      "description": "Read-only document viewer for /mnt/network_drive",
+      "url": "https://github.com/kingfish372/HA_Doc_browser"
+    }
+  }
+}
